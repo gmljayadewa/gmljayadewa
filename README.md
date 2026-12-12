@@ -46,11 +46,10 @@ I built and deployed **Deora**, a real-world e-commerce application for a Sri La
 
 ---
 
-### 📊 GitHub Stats
+### 💻 Most Used Languages
 
 <div align="center">
 
-![Malsha's GitHub stats](https://github-readme-stats.vercel.app/api?username=gmljayadewa&show_icons=true&theme=dark&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gmljayadewa&layout=compact&theme=dark&hide_border=true)
 
 </div>
@@ -60,8 +59,7 @@ I built and deployed **Deora**, a real-world e-commerce application for a Sri La
 ### 📌 Pinned Projects
 
 - **[Deora](#)** — Full-stack e-commerce platform for a dry foods & beverages business (Next.js, PostgreSQL, Prisma)
-- **[Ecommerce_API](#)** — Guided, from-scratch e-commerce REST API build (Node.js, PostgreSQL)
-- **[server-stats.sh](#)** — Bash script for server performance monitoring (CPU, memory, disk, top processes)
+- **[Pulsewatch](#)** — 🚧 *Ongoing* — Server/app monitoring tool built with Node.js and PostgreSQL
 
 ---
 
