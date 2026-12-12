@@ -10,23 +10,33 @@ I built and deployed Deora, a real-world e-commerce application for a Sri Lankan
   <a href="https://www.deora.store/"><strong>Visit Deora ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/gmljayadewa/Deora-Full-stack-web-development"><strong>Explore the code</strong></a>
 </p><table>
-<tr>
-<td width="50%" valign="top">⚙️ Backend engineering
-I enjoy tracing requests through an API and finding out why something went wrong.
-</td>
-<td width="50%" valign="top">🗃️ Databases
-I'm interested in how to keep orders and stock in sync when several people shop at once.
-</td>
-</tr>
-<tr>
-<td valign="top">🛒 E-commerce
-I built Deora's checkout so customers can choose cash on delivery or bank transfer.
-</td>
-<td valign="top">☁️ Cloud & DevOps
-I'm exploring Linux, Docker and AWS to understand how applications run after deployment.
-</td>
-</tr>
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <h4>⚙️ Backend</h4>
+      <p>I build APIs that handle sign-ins and protect customer orders.</p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h4>🗃️ Databases</h4>
+      <p>I use PostgreSQL transactions to keep orders and stock in sync.</p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h4>🛒 E-commerce</h4>
+      <p>I built Deora’s checkout for cash on delivery and bank transfers.</p>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <h4>☁️ Cloud &amp; DevOps</h4>
+      <p>I’m exploring how apps run in the cloud with Linux, Docker and AWS.</p>
+    </td>
+  </tr>
 </table><p align="center">
-  <a href="https://www.linkedin.com/in/malshajayadewa/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/gmljayadewa?tab=repositories"><img src="https://img.shields.io/badge/My_projects-24292f?style=for-the-badge&amp;logo=github" alt="My GitHub projects" /></a>
-</p><p align="center"><strong>Open to Junior and Associate Software Engineer roles in Sri Lanka and remote teams.</strong></p>
+  <a href="https://x.com/JayadewaGml" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/x/111827/FFFFFF" alt="X (Twitter)" width="32" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/malshajayadewa/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="32" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="https://medium.com/@gmljayadewa25" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/medium/111827/FFFFFF" alt="Medium" width="32" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="https://dribbble.com/gml-jayadewa" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/dribbble/EA4C89" alt="Dribbble" width="32" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/gmljayadewa?tab=repositories"><img src="https://skillicons.dev/icons?i=github" alt="My GitHub projects" width="32" height="32" /></a>
+</p><h3 align="center">💬 I like figuring out what happens after someone clicks “Place order.”</h3>
+<p align="center"><strong>Open to Junior and Associate Software Engineer roles · Sri Lanka &amp; Remote</strong></p>
