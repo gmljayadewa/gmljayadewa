@@ -13,6 +13,8 @@
 </p>I'm a BIT undergraduate at the University of Colombo School of Computing in Sri Lanka. I build web apps with TypeScript and enjoy tracing a request from a click in the browser to a change in the database.
 Projects
 🛒 Deora · Live
+Built with Next.js, React, TypeScript, Tailwind CSS v4, PostgreSQL and Prisma.
+
 I built and deployed Deora, a real-world e-commerce application for a Sri Lankan dry foods and beverages business. Customers can order online and pay by bank transfer or cash on delivery. The team manages orders, verifies payments and tracks inventory in one place.
 
 One detail I care about is what happens when an order is cancelled. Deora updates the order and restores the stock in a single PostgreSQL transaction. If either step fails, both changes roll back.
@@ -45,6 +47,8 @@ What I work on
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Next.js-171717?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&amp;logo=tailwindcss&amp;logoColor=38BDF8" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Node.js-38783C?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
